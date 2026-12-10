@@ -12,8 +12,20 @@ indicative rather than definitive.
 
 - Python 3
 - Scapy (installed from `requirements.txt`)
+- Git (to clone the project)
 - Permission to send raw network packets
 - Windows only: [Npcap](https://npcap.com/) installed
+
+## Clone the project
+
+Replace the example URL with the repository's actual Git URL, then run:
+
+```bash
+git clone https://github.com/your-username/your-repository.git
+cd your-repository
+```
+
+Run the installation commands below from this project directory.
 
 ## Install and run on Linux
 
