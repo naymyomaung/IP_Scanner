@@ -67,13 +67,21 @@ Npcap and an elevated terminal to send ARP packets on Windows.
    Enter only the address, not a CIDR suffix such as `/24`.
 3. Wait for the scan to finish. The script scans that address's `/24` subnet
    (for example, `10.10.0.1` scans `10.10.0.0/24`).
-4. Review the results:
+4. The script shows a numbered list of responding devices. To label one, enter
+   its number and type a name, such as `My Phone`. Enter a blank line at the
+   number prompt when you are finished. Names are saved in `devices.json` next
+   to the script and matched by MAC address.
+5. Review the results:
    - **Normal** means one MAC address was observed for that IP.
    - **DUPLICATE?** means multiple MAC addresses were observed for that IP and
      may indicate an IP conflict.
+   - The table includes each device's number and saved name; unlabeled devices
+     appear as `Unknown`.
    - The summary reports whether a possible duplicate was found and how many
      active IP addresses responded.
 
 The subnet size is currently fixed at `/24`. A scan with no responses may mean
 the address or network is incorrect, the device is not reachable on the local
 segment, or the required packet permissions are missing.
+Phones using a randomized/private MAC address may need to be named again if
+that address changes.
